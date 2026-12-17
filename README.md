@@ -29,7 +29,7 @@
 
 <a href="https://rizki-portfolio-self.vercel.app/"><img src="https://img.shields.io/badge/portfolio-visit%20site-ffb454?style=for-the-badge&logo=vercel&logoColor=black&labelColor=0b0d10" alt="portfolio" /></a>
 <a href="https://github.com/kiiiihasss"><img src="https://img.shields.io/badge/github-kiiiihasss-21262d?style=for-the-badge&logo=github&logoColor=white&labelColor=0b0d10" alt="github" /></a>
-<a href="https://www.linkedin.com/in/kiiiihassss"><img src="https://img.shields.io/badge/linkedin-kiiiihassss-21262d?style=for-the-badge&logo=linkedin&logoColor=white&labelColor=0b0d10" alt="linkedin" /></a>
+<a href="https://www.linkedin.com/in/kiiiihassss"><img src="https://img.shields.io/badge/linkedin-Muhammad Rizki Surya Pratama-21262d?style=for-the-badge&logo=linkedin&logoColor=white&labelColor=0b0d10" alt="linkedin" /></a>
 <br/>
 <a href="https://www.instagram.com/kiiiihassss_/"><img src="https://img.shields.io/badge/instagram-%40kiiiihassss_-21262d?style=for-the-badge&logo=instagram&logoColor=white&labelColor=0b0d10" alt="instagram" /></a>
 <a href="https://www.youtube.com/@kiiiihassss_"><img src="https://img.shields.io/badge/youtube-%40kiiiihassss_-21262d?style=for-the-badge&logo=youtube&logoColor=white&labelColor=0b0d10" alt="youtube" /></a>
